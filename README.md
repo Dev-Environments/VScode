@@ -1,6 +1,6 @@
 # VScode for Android
 
-**Run a full, local Visual Studio Code IDE directly on your Android phone, tablet, Chromebook, or Samsung DeX — no cloud server required.**
+**Run a full, local Visual Studio Code IDE directly on your Android phone, tablet, foldable, Chromebook, Samsung DeX, Android TV, or Android XR — no cloud server required.**
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=dev.environment.VScode_PaidR1">
@@ -14,7 +14,7 @@
   </a>
 </p>
 
-This is the official issue tracker and feature request repository for **VScode for Android** by **Dev.Environments**.
+This is the official issue tracker and feature request repository for **VScode for Android** by **Dev.Environments**
 
 ---
 
