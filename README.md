@@ -1,2 +1,58 @@
 # VScode for Android
-**You can Open/Close Issues and Request a Feature to improve app VScode for Android**
+
+**Run a full, local Visual Studio Code IDE directly on your Android phone, tablet, Chromebook, or Samsung DeX — no cloud server required.**
+
+[[https://img.shields.io/badge/Google%20Play-VScode%20for%20Android-3DDC84?logo=googleplay&logoColor=white]](https://play.google.com/store/apps/details?id=dev.environment.VScode_PaidR1)
+[[https://img.shields.io/github/issues/Dev-Environments/VScode]](https://github.com/Dev-Environments/VScode/issues)
+[[https://img.shields.io/badge/Docs-Wiki-blue?logo=github]](https://github.com/Dev-Environments/VScode/wiki)
+
+This is the official issue tracker and feature request repository for **VScode for Android** by **Dev.Environments**.
+
+---
+
+## Why VScode for Android?
+
+VScode for Android brings the real desktop VS Code experience to Android with a built-in Linux development environment, integrated terminal, extensions support, and one-tap toolchain setup — all running locally on your device.
+
+### Key Features
+
+- **Full Desktop-Class VS Code Locally on Android**: Edit, debug, run terminals, and manage projects offline directly on your device with access to internal storage (`/internal-storage`).
+- **One-Tap Environments Hub**: Set up complete, Android-optimized development stacks in minutes:
+  - **Python 3 & AI** — Python 3, `pip`, and Notebooks
+  - **Node.js & TypeScript** — Node.js, `npm`, Yarn, and TypeScript
+  - **Java & Kotlin JDK** — JDK 21 / 17 / 11, Gradle, and Maven
+  - **C / C++ Toolchain** — GCC, Clang, CMake, and debuggers
+  - **PHP & Composer** — PHP CLI, Composer, and Laravel stack
+  - **Android & ADB Tools** — Android SDK, Wireless ADB Manager, and Java 17 & 21
+  - **Git, GitHub & Copilot** — One-tap GitHub browser sign-in, Git identity, SSH keys, GitHub Pull Requests, and **GitHub Copilot** support
+- **Multiple Isolated Workspaces**: Create separate workspaces for different projects, languages, or clients.
+- **Built for Touch, Keyboards, Mice & DeX**:
+  - Custom **Extra Keys** bar (`Esc`, `Tab`, `Ctrl`, `Alt`, arrow keys, context menu) designed for coding on mobile
+  - External Bluetooth/USB keyboard and mouse support, plus tablet, foldable, Chromebook, and **Samsung DeX** layouts
+- **Full Synchronized VS Code & App Theme System**: Whichever color theme you choose inside the VS Code editor (built-in or from any marketplace theme extension) automatically syncs and applies across the entire Android app UI — alongside Material You, GitHub Dark/Light, and High-Contrast themes.
+- **Extensions & VSIX Support**: Install extensions directly from the marketplace or sideload `.vsix` packages.
+- **Android 12+ Stability Guard**: Guided built-in setup to lift Android's Phantom Process Killer limit so heavy builds, Gradle daemons, and language servers stay running smoothly.
+- **LAN Access**: Open your running VS Code workspace from another device on the same Wi-Fi via `https://vscode.local:8080`.
+
+---
+
+## Report a Bug or Request a Feature
+
+Your feedback directly shapes every release of **VScode for Android**.
+
+- **Found a bug?** [Open a Bug Report](https://github.com/Dev-Environments/VScode/issues/new/choose) and include:
+  - Device model, Android version, and CPU architecture (`arm64`, `arm`, `x86_64`)
+  - VScode for Android app version
+  - Clear steps to reproduce (screenshots or screen recordings help a lot)
+- **Have an idea?** [Submit a Feature Request](https://github.com/Dev-Environments/VScode/issues/new/choose) describing what you want to build and how it would improve your workflow.
+
+> Before opening a new issue, please search [existing issues](https://github.com/Dev-Environments/VScode/issues) to see if it has already been reported or fixed in the latest release.
+
+---
+
+## Links & Support
+
+- **Google Play Store**: [Download VScode for Android](https://play.google.com/store/apps/details?id=dev.environment.VScode_PaidR1)
+- **Documentation & Guides**: [GitHub Wiki](https://github.com/Dev-Environments/VScode/wiki)
+- **YouTube Tutorials**: [@Dev.Environments](https://www.youtube.com/@Dev.Environments)
+- **Email Support**: `vscodeDev.Environments@gmail.com`
