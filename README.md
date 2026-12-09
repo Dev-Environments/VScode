@@ -2,9 +2,17 @@
 
 **Run a full, local Visual Studio Code IDE directly on your Android phone, tablet, Chromebook, or Samsung DeX — no cloud server required.**
 
-[[https://img.shields.io/badge/Google%20Play-VScode%20for%20Android-3DDC84?logo=googleplay&logoColor=white]](https://play.google.com/store/apps/details?id=dev.environment.VScode_PaidR1)
-[[https://img.shields.io/github/issues/Dev-Environments/VScode]](https://github.com/Dev-Environments/VScode/issues)
-[[https://img.shields.io/badge/Docs-Wiki-blue?logo=github]](https://github.com/Dev-Environments/VScode/wiki)
+<p>
+  <a href="https://play.google.com/store/apps/details?id=dev.environment.VScode_PaidR1">
+    <img src="https://img.shields.io/badge/Google%20Play-VScode%20for%20Android-3DDC84?logo=googleplay&logoColor=white" alt="Get it on Google Play" />
+  </a>
+  <a href="https://github.com/Dev-Environments/VScode/issues">
+    <img src="https://img.shields.io/github/issues/Dev-Environments/VScode" alt="GitHub Issues" />
+  </a>
+  <a href="https://github.com/Dev-Environments/VScode/wiki">
+    <img src="https://img.shields.io/badge/Docs-Wiki-2F81F7?logo=github&logoColor=white" alt="Documentation Wiki" />
+  </a>
+</p>
 
 This is the official issue tracker and feature request repository for **VScode for Android** by **Dev.Environments**.
 
