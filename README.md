@@ -9,8 +9,8 @@
   <a href="https://github.com/Dev-Environments/VScode/issues">
     <img src="https://img.shields.io/github/issues/Dev-Environments/VScode" alt="GitHub Issues" />
   </a>
-  <a href="https://github.com/Dev-Environments/VScode/wiki">
-    <img src="https://img.shields.io/badge/Docs-Wiki-2F81F7?logo=github&logoColor=white" alt="Documentation Wiki" />
+  <a href="https://Dev-Environments.com">
+    <img src="https://img.shields.io/badge/Website-Browser-4285F4?logo=googlechrome&logoColor=white" alt="Website" />
   </a>
 </p>
 
@@ -60,7 +60,9 @@ Your feedback directly shapes every release of **VScode for Android**.
 
 ## Links & Support
 
+- **Official Website**: [Dev-Environments.com](https://dev-environments.com)
 - **Google Play Store**: [Download VScode for Android](https://play.google.com/store/apps/details?id=dev.environment.VScode_PaidR1)
-- **Documentation & Guides**: [GitHub Wiki](https://github.com/Dev-Environments/VScode/wiki)
+- **Privacy Policy**: [dev-environments.com/privacy](https://dev-environments.com/privacy)
+- **Terms of Service**: [dev-environments.com/terms](https://dev-environments.com/terms)
 - **YouTube Tutorials**: [@Dev.Environments](https://www.youtube.com/@Dev.Environments)
 - **Email Support**: `vscodeDev.Environments@gmail.com`
