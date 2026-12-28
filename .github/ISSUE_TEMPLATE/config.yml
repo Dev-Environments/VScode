@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🐛 Report a Bug (Private Issue Tracker)
+    url: https://issues.dev-environments.com/vscode
+    about: Submit a private bug report directly to the VScode for Android engineering team and receive status & closure replies.
+  - name: 💡 Request a Feature (Private Issue Tracker)
+    url: https://issues.dev-environments.com/vscode?tab=feature
+    about: Suggest a new feature, toolchain, or workflow improvement privately.
+  - name: 💬 Check My Tickets & Replies
+    url: https://issues.dev-environments.com/vscode?tab=my-tickets
+    about: View status updates and replies on your existing reports.
