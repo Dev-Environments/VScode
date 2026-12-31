@@ -17,7 +17,8 @@
   </a>
 </p>
 
-This is the official issue tracker and feature request repository for **VScode for Android** by **Dev.Environments**
+> [!NOTE]
+> **Reporting a bug, requesting a feature, or checking replies?** All issues are handled privately on our **[Official Issue Tracker](https://issues.dev-environments.com/vscode)** — jump to **[Report a Bug or Request a Feature](#report-a-bug-or-request-a-feature)** below for steps and quick tips.
 
 ---
 
@@ -52,8 +53,7 @@ VScode for Android brings the real desktop VS Code experience to Android with a 
 Your feedback directly shapes every release of **VScode for Android**.
 
 - **Found a bug?** [Open a Private Bug Report](https://issues.dev-environments.com/vscode) and include:
-  - Device model, Android version, and CPU architecture (`arm64`, `arm`, `x86_64`)
-  - VScode for Android app version
+  - **App & Device Info:** inside the VScode editor, open **Menu (`☰`) → Help → About → Copy** and paste it directly into the form *(automatically includes App & Code version, device model, RAM/storage, browser, Android OS, and Workspace OS/CPU architecture)*
   - Clear steps to reproduce (screenshots or screen recordings help a lot)
 - **Have an idea?** [Submit a Feature Request](https://issues.dev-environments.com/vscode?tab=feature) describing what you want to build and how it would improve your workflow.
 
