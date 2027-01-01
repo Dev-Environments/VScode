@@ -68,4 +68,4 @@ Your feedback directly shapes every release of **VScode for Android**.
 - **Privacy Policy**: [dev-environments.com/privacy](https://dev-environments.com/privacy)
 - **Terms of Service**: [dev-environments.com/terms](https://dev-environments.com/terms)
 - **YouTube Tutorials**: [@Dev.Environments](https://www.youtube.com/@Dev.Environments)
-- **Email Support**: `vscodeDev.Environments@gmail.com`
+- **Email Support**: `support@dev-environments.com`
